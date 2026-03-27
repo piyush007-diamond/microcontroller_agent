@@ -1,0 +1,15 @@
+C:\Users\Piyush\Downloads\microcontroller agent\ACCurrentProject\ACCurrentProject.ino: In function 'void setup()':
+C:\Users\Piyush\Downloads\microcontroller agent\ACCurrentProject\ACCurrentProject.ino:37:10: error: 'class ACS712' has no member named 'midpoint'; did you mean 'int ACS712::_midPoint'? (not accessible from this context)
+   37 |   sensor.midpoint = 2048; // Default for 12-bit is 4096/2
+      |          ^~~~~~~~
+In file included from C:\Users\Piyush\Downloads\microcontroller agent\ACCurrentProject\ACCurrentProject.ino:10:
+C:\Users\Piyush\Documents\Arduino\libraries\ACS712/ACS712.h:132:15: note: declared private here
+  132 |     int       _midPoint;
+      |               ^~~~~~~~~
+
+[92mUsed library[0m [92mVersion[0m [90mPath[0m
+[93mACS712[0m       0.4.0   [90mC:\Users\Piyush\Documents\Arduino\libraries\ACS712[0m
+
+[92mUsed platform[0m [92mVersion[0m [90mPath[0m
+[93mesp32:esp32[0m   3.3.6   [90mC:\Users\Piyush\AppData\Local\Arduino15\packages\esp32\hardware\esp32\3.3.6[0m
+Error during build: exit status 1
